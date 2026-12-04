@@ -57,6 +57,17 @@ const items = [
       </svg>
     ),
   },
+  {
+    num: '06',
+    title: 'AI Research / Innovation',
+    desc: 'Research-led exploration of emerging areas in data and AI to help enterprises innovate, differentiate, and grow their business.',
+    color: 'pink',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+        <path d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 7v1m0 6v1m-3-4H7m8 0h-1"/>
+      </svg>
+    ),
+  },
 ];
 
 function useInView(ref) {

@@ -111,12 +111,6 @@
   gap: 18px;
 }
 
-/* Last 2 cards centred */
-@media (min-width: 769px) {
-  .mv__grid .mv-card:nth-child(4) { grid-column: 1 / 2; margin-left: auto; width: 100%; }
-  .mv__grid .mv-card:nth-child(5) { grid-column: 2 / 3; }
-}
-
 .mv-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -148,12 +142,14 @@
 .mv-card--green::before  { background: var(--accent-green); }
 .mv-card--purple::before { background: var(--accent-purple); }
 .mv-card--teal::before   { background: var(--accent-teal); }
+.mv-card--pink::before   { background: #DB2777; }
 
 .mv-card:hover.mv-card--blue   { border-color: rgba(19,82,204,0.25); }
 .mv-card:hover.mv-card--orange { border-color: rgba(249,115,22,0.25); }
 .mv-card:hover.mv-card--green  { border-color: rgba(22,163,74,0.25); }
 .mv-card:hover.mv-card--purple { border-color: rgba(124,58,237,0.25); }
 .mv-card:hover.mv-card--teal   { border-color: rgba(8,145,178,0.25); }
+.mv-card:hover.mv-card--pink   { border-color: rgba(219,39,119,0.25); }
 
 /* Icon */
 .mv-card__icon-wrap {
@@ -171,6 +167,7 @@
 .mv-icon--green  { background: rgba(22,163,74,0.1);  color: var(--accent-green); }
 .mv-icon--purple { background: rgba(124,58,237,0.1); color: var(--accent-purple); }
 .mv-icon--teal   { background: rgba(8,145,178,0.1);  color: var(--accent-teal); }
+.mv-icon--pink   { background: rgba(219,39,119,0.1); color: #DB2777; }
 
 /* Number */
 .mv-card__num {
@@ -209,8 +206,6 @@
 }
 @media (max-width: 900px) {
   .mv__grid { grid-template-columns: repeat(2, 1fr); }
-  .mv__grid .mv-card:nth-child(4),
-  .mv__grid .mv-card:nth-child(5) { grid-column: auto; margin-left: 0; }
 }
 @media (max-width: 580px) {
   .mission-vision { padding: 64px 0; }
