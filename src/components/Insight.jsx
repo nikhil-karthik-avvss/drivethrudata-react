@@ -3,13 +3,25 @@ import './Insight.css';
 
 const quotes = [
   {
-    heading: 'Building an Enterprise AI Platform is Like Climbing a Great Mountain.',
+    heading: 'AI Enablement - Training',
+    text: 'We deliver industry use case driven technical training that equips beginners and early career aspirants with the practical skills to pursue and succeed in AI based roles.',
+    image: '/objectives/training.svg',
+    alt: 'Technical AI training',
+    badge: 'AI Enablement',
   },
   {
-    heading: 'Every Great Climb Requires an Expert Guide — Someone Who Knows the Terrain and Leads You to the Summit.',
+    heading: 'Leadership Coaching on AI',
+    text: 'Best in class coaching and orientation programs that strengthen leaders\' foundation in AI and enable them to apply it effectively to their day to day work.',
+    image: '/objectives/coaching.svg',
+    alt: 'Leadership coaching on AI',
+    badge: 'Leadership Coaching',
   },
   {
-    heading: 'DriveThruData Partners With You to Build, Scale, and Conquer Enterprise AI — Every Step of the Way.',
+    heading: 'Consulting / Solution Development',
+    text: 'We enable customers to implement AI powered transformation with confidence, guided by our proven consulting framework, process and approach.',
+    image: '/objectives/consulting.svg',
+    alt: 'Consulting and solution development',
+    badge: 'Consulting & Solutions',
   },
 ];
 
@@ -35,22 +47,28 @@ export default function Insight() {
 
   return (
     <section className="insight">
+      <div className="container">
+        <header className="insight__header">
+          <span className="insight__title-kicker">What Drives Us</span>
+          <h2 className="insight__title">Our Business Objective</h2>
+          <span className="insight__title-bar" />
+        </header>
+      </div>
       <div className="container insight__inner">
         {/* Image */}
         <div className="insight__img-wrap">
-          <img src="/mountain-climb.png" alt="Climbing together" className="insight__img" />
+          <img src={q.image} alt={q.alt} className={`insight__img ${animating ? 'insight__img--out' : 'insight__img--in'}`} />
           <div className="insight__img-badge">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-            <span>Enterprise AI Journey</span>
+            <span>{q.badge}</span>
           </div>
         </div>
 
         {/* Quotes */}
         <div className="insight__content">
-          <div className="section-eyebrow">Our Business Objective</div>
-
           <div className={`insight__quote ${animating ? 'insight__quote--out' : 'insight__quote--in'}`}>
             <h2 className="insight__heading">{q.heading}</h2>
+            <p className="insight__text">{q.text}</p>
           </div>
 
           <div className="insight__dots">

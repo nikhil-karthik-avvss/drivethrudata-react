@@ -90,8 +90,8 @@
 
 .insight__heading {
   font-family: var(--font-heading);
-  font-size: clamp(1.1rem, 1.8vw, 1.4rem);
-  font-weight: 400;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
   line-height: 1.55;
   letter-spacing: -0.01em;
   color: var(--text-heading);
@@ -137,4 +137,56 @@
 @media (max-width: 480px) {
   .insight { padding: 64px 0; }
   .insight__heading { font-size: 1.5rem; }
+}
+
+/* ── Image swap (synced with quote animation) ── */
+.insight__img--in  { animation: insightImgIn  0.4s ease forwards; }
+.insight__img--out { animation: insightImgOut 0.32s ease forwards; }
+@keyframes insightImgIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes insightImgOut { from { opacity: 1; } to { opacity: 0; } }
+
+.insight__text {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+/* ── Section title ── */
+.insight { padding-top: 70px; }
+.insight__header {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.insight__title-kicker {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.insight__title {
+  margin: 16px 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  background: linear-gradient(90deg, var(--text-heading), var(--primary) 70%, var(--accent-teal));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.insight__title-bar {
+  display: block;
+  width: 84px;
+  height: 5px;
+  margin: 0 auto;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent-teal));
 }
